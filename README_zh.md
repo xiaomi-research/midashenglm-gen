@@ -6,8 +6,8 @@
     <p>
     </p>
     <a href="https://arxiv.org/abs/2608.11804"><img src="https://img.shields.io/badge/arXiv-2608.11804-b31b1b" alt="arXiv"></a>
-    <img src="https://img.shields.io/badge/HuggingFace-555555" alt="HuggingFace"><a href="https://huggingface.co/mispeech/midashenglm-gen"><img src="https://img.shields.io/badge/Model-FFD21E" alt="Model"></a>
-    <img src="https://img.shields.io/badge/Demo-555555" alt="Demo"><a href="https://xingws.github.io/midashenglm-gen-demo/"><img src="https://img.shields.io/badge/Page-0366d6" alt="Demo Page"></a>
+    <a href="https://huggingface.co/mispeech/midashenglm-gen"><img src="https://img.shields.io/badge/HuggingFace-Model-FFD21E" alt="HuggingFace Model"></a>
+    <a href="https://xingws.github.io/midashenglm-gen-demo/"><img src="https://img.shields.io/badge/Demo-Page-0366d6" alt="Demo Page"></a>
     <a href="https://github.com/xiaomi-research/midashenglm-gen"><img src="https://img.shields.io/badge/GitHub-Repo-181717" alt="GitHub"></a>
 </div>
 
