@@ -5,7 +5,7 @@
     <b><em>基于 LLM 驱动自回归流匹配的统一音频场景生成</em></b>
     <p>
     </p>
-    <a href="TBD"><img src="https://img.shields.io/badge/arXiv-TBD-b31b1b" alt="arXiv"></a>
+    <a href="https://arxiv.org/abs/2608.11804"><img src="https://img.shields.io/badge/arXiv-2608.11804-b31b1b" alt="arXiv"></a>
     <img src="https://img.shields.io/badge/HuggingFace-555555" alt="HuggingFace"><a href="https://huggingface.co/mispeech/midashenglm-gen"><img src="https://img.shields.io/badge/Model-FFD21E" alt="Model"></a>
     <img src="https://img.shields.io/badge/Demo-555555" alt="Demo"><a href="https://xingws.github.io/midashenglm-gen-demo/"><img src="https://img.shields.io/badge/Page-0366d6" alt="Demo Page"></a>
     <a href="https://github.com/xiaomi-research/midashenglm-gen"><img src="https://img.shields.io/badge/GitHub-Repo-181717" alt="GitHub"></a>
@@ -185,6 +185,8 @@ uv run python infer.py \
   title={MiDashengLM-Gen: Unified Audio Scene Generation via LLM-Driven Autoregressive Flow Matching},
   author={Sun, Xingwei and Dinkel, Heinrich and Li, Gang and Mei, Jiahao and Niu, Yadong and Han, Zerui and Jiang, Yuepeng and Zhou, Jiahao and Fan, Lichun and Luan, Jian},
   journal={arXiv preprint},
+  eprint={2608.11804},
+  archivePrefix={arXiv},
   year={2026}
 }
 ```
